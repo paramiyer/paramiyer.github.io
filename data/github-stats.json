@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T16:43:05.667Z",
-  "refreshed_label": "30 Nov 2026",
+  "generated_at": "2026-12-07T16:46:51.020Z",
+  "refreshed_label": "7 Dec 2026",
   "project_count": 11,
   "public_project_count": 5,
   "capability_count": 9,
@@ -22,13 +22,13 @@
       "2019": 8,
       "2020": 25,
       "2021": 14,
-      "2022": 17,
+      "2022": 16,
       "2023": 15,
       "2024": 5,
-      "2025": 12,
+      "2025": 15,
       "2026": 7
     },
-    "total": 180,
+    "total": 182,
     "works": 9,
     "hIndex": 5
   },
@@ -39,7 +39,7 @@
     "prs": 0,
     "runs": 0,
     "scope": "the GitHub API across public repositories only",
-    "staleBy": 78
+    "staleBy": 85
   },
   "projects": [
     {
